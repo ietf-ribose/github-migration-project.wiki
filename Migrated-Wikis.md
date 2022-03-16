@@ -1,4 +1,4 @@
-- Migrated
+## Migrated
   - InterWiki.md
   - InterMapTxt.md
   - RecentChanges.md
@@ -184,7 +184,7 @@
   - IETF113SprintSignUp.md
   - IETF113Sprint.md
 
-- Skipped
+## Skipped
   - TracModPython.md
   - TracRss.md
   - WikiRestructuredText.md
